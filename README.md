@@ -1,12 +1,12 @@
 neuroFit xAPI profile
-version: v0
+version: v0.1
 
 ## Verbs
 Convention is that verbs are few, generic, reusable, and all past tense:
 - Attended
 - Completed
 
-In v0, the verbs are attended and completed.
+In v0.1, the verbs are attended and completed.
 
 ## Object
 An object is a required element of an xAPI statement that accepts:
@@ -16,12 +16,12 @@ An object is a required element of an xAPI statement that accepts:
 - StatementRef
 - SubStatement
 
-In v0, lifestyle wellness activities (object/LWA.json, object/CF.json) are typed as lifestyle wellness activity. Each one also has an LWA category extension (extension/extensions.json) that gives one of the five categories of the neuroFit modified activity questionnaire:
+In v0.1, lifestyle wellness activities (object/LWA.json, object/CF.json) are typed as lifestyle wellness activity. Each one also has an LWA category extension (extension/extensions.json) that gives one of the five categories of the neuroFit modified activity questionnaire:
 - Social
 - Physical
 - Mental
 - Hobbies, tasks, and skills
-- Media
+- Reflection and media
 
 The categories are activity types narrower than lifestyle wellness activity (nf:type/LWA/social, etc.).
 
@@ -35,6 +35,15 @@ Activity ids follow the pattern nf:activity/FOLDER/slug, where slugs are lowerca
 
 ## Building the profile
 Concepts are edited in their own files (verb/, type/, extension/, object/). Before each push, run `python build_profile.py`: it copies every concept into the "concepts" array of profile.json, so the published profile is complete. Edit only the top part of profile.json (labels, author, versions); the concepts array is overwritten on each build.
+
+## Versions
+Each published change to the profile gets a new version; a published version is never edited in place.
+- Add the new version at the top of "versions" in profile.json, with "wasRevisionOf" naming the previous version and "generatedAtTime" the release date.
+- Set "inScheme" of every concept to the new version (it names the profile version being described), then rebuild.
+- Never rename or delete a published id. To retire a concept, set "deprecated": true and, if it has a replacement, add the new concept alongside it.
+
+Versions so far: v0 (2026-11-07), v0.1 (2026-12-08: hyphenated ids, lifestyle wellness activity type with the LWA category extension, survey and HFACS code types, MRS-15 scores extension).
+
 # Standards
 This project uses W3C standards: 
 - W3 ID

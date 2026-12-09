@@ -9,7 +9,7 @@
     {
       "id": "nf:type/exposure",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "exposure"
@@ -21,7 +21,7 @@
     {
       "id": "nf:type/lifestyle-wellness-activity",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "lifestyle wellness activity"
@@ -40,7 +40,7 @@
     {
       "id": "nf:type/LWA/social",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "social"
@@ -55,7 +55,7 @@
     {
       "id": "nf:type/LWA/physical",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "physical"
@@ -70,7 +70,7 @@
     {
       "id": "nf:type/LWA/mental",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "mental"
@@ -85,7 +85,7 @@
     {
       "id": "nf:type/LWA/hobbies-tasks-skills",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "hobbies, tasks, and skills"
@@ -100,10 +100,10 @@
     {
       "id": "nf:type/LWA/media",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
-        "en": "media"
+        "en": "reflection and media"
       },
       "definition": {
         "en": "An activity done mostly by taking in media or reflecting, with little active output (e.g., watching TV, listening to music or podcasts, scrolling social media, prayer, meditation). One of the five activity categories of the neuroFit modified activity questionnaire."
@@ -115,7 +115,7 @@
     {
       "id": "nf:type/hfacs-code",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "HFACS code"
@@ -127,7 +127,7 @@
     {
       "id": "nf:type/survey",
       "type": "ActivityType",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "survey"

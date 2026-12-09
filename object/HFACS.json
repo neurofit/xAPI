@@ -9,7 +9,7 @@
     {
       "id": "nf:activity/HFACS/task-saturation",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -25,7 +25,7 @@
     {
       "id": "nf:activity/HFACS/fatigue",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -41,7 +41,7 @@
     {
       "id": "nf:activity/HFACS/channelized-attention",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -57,7 +57,7 @@
     {
       "id": "nf:activity/HFACS/burnout",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -73,7 +73,7 @@
     {
       "id": "nf:activity/HFACS/haste",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -89,7 +89,7 @@
     {
       "id": "nf:activity/HFACS/spatial-disorientation",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -105,7 +105,7 @@
     {
       "id": "nf:activity/HFACS/distraction",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",

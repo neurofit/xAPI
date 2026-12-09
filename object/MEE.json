@@ -9,7 +9,7 @@
     {
       "id": "nf:activity/MEE/sleep-loss",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",

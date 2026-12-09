@@ -9,7 +9,7 @@
     {
       "id": "nf:activity/CF/library",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -28,7 +28,7 @@
     {
       "id": "nf:activity/CF/cafe",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -47,7 +47,7 @@
     {
       "id": "nf:activity/CF/wellness-center",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -66,7 +66,7 @@
     {
       "id": "nf:activity/CF/aarp-safe-driving",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -85,7 +85,7 @@
     {
       "id": "nf:activity/CF/ai-for-image-creation",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -104,7 +104,7 @@
     {
       "id": "nf:activity/CF/ageless-motion-to-music",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -123,7 +123,7 @@
     {
       "id": "nf:activity/CF/aging-creatively",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -142,7 +142,7 @@
     {
       "id": "nf:activity/CF/ikebana",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -161,7 +161,7 @@
     {
       "id": "nf:activity/CF/backgammon",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -180,7 +180,7 @@
     {
       "id": "nf:activity/CF/balance-in-everyday-life",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -199,7 +199,7 @@
     {
       "id": "nf:activity/CF/belly-dancing",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -218,7 +218,7 @@
     {
       "id": "nf:activity/CF/better-retirement",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -237,7 +237,7 @@
     {
       "id": "nf:activity/CF/bingo",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -256,7 +256,7 @@
     {
       "id": "nf:activity/CF/writers-group",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -275,7 +275,7 @@
     {
       "id": "nf:activity/CF/cell-phone-basics",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -294,7 +294,7 @@
     {
       "id": "nf:activity/CF/drawing-and-painting",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -313,7 +313,7 @@
     {
       "id": "nf:activity/CF/earth-stone-sea",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -332,7 +332,7 @@
     {
       "id": "nf:activity/CF/exploring-mindfulness",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -351,7 +351,7 @@
     {
       "id": "nf:activity/CF/storytelling",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -370,7 +370,7 @@
     {
       "id": "nf:activity/CF/food-is-medicine",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -389,7 +389,7 @@
     {
       "id": "nf:activity/CF/morning-yoga",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -408,7 +408,7 @@
     {
       "id": "nf:activity/CF/golden-connections",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -427,7 +427,7 @@
     {
       "id": "nf:activity/CF/impressionist-painting",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -446,7 +446,7 @@
     {
       "id": "nf:activity/CF/international-poetry-club",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -465,7 +465,7 @@
     {
       "id": "nf:activity/CF/intro-to-poetry",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -484,7 +484,7 @@
     {
       "id": "nf:activity/CF/kaffeeklatsch",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -503,7 +503,7 @@
     {
       "id": "nf:activity/CF/birding",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -522,7 +522,7 @@
     {
       "id": "nf:activity/CF/mahjong-101",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -541,7 +541,7 @@
     {
       "id": "nf:activity/CF/mahjong-102",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -560,7 +560,7 @@
     {
       "id": "nf:activity/CF/mahjong-103",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -579,7 +579,7 @@
     {
       "id": "nf:activity/CF/mens-group",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -598,7 +598,7 @@
     {
       "id": "nf:activity/CF/older-wiser-happier",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -617,7 +617,7 @@
     {
       "id": "nf:activity/CF/paperscapes",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -636,7 +636,7 @@
     {
       "id": "nf:activity/CF/pilates",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -655,7 +655,7 @@
     {
       "id": "nf:activity/CF/poetry-music-meaning",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -674,7 +674,7 @@
     {
       "id": "nf:activity/CF/purposeful-retirement",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -693,7 +693,7 @@
     {
       "id": "nf:activity/CF/rooted-in-care",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -712,7 +712,7 @@
     {
       "id": "nf:activity/CF/skin-care-101",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -731,7 +731,7 @@
     {
       "id": "nf:activity/CF/stability",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -750,7 +750,7 @@
     {
       "id": "nf:activity/CF/staying-safe-online",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -769,7 +769,7 @@
     {
       "id": "nf:activity/CF/stretch-and-strengthen",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -788,7 +788,7 @@
     {
       "id": "nf:activity/CF/taiji",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -807,7 +807,7 @@
     {
       "id": "nf:activity/CF/tea-talk",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -826,7 +826,7 @@
     {
       "id": "nf:activity/CF/travel-sharing",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -845,7 +845,7 @@
     {
       "id": "nf:activity/CF/female-sexuality",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -864,7 +864,7 @@
     {
       "id": "nf:activity/CF/using-ai",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -883,7 +883,7 @@
     {
       "id": "nf:activity/CF/using-instagram",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -902,7 +902,7 @@
     {
       "id": "nf:activity/CF/wool-felting",
       "type": "Activity",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",

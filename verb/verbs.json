@@ -9,7 +9,7 @@
     {
       "id": "nf:verb/attended",
       "type": "Verb",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "attended"
@@ -24,7 +24,7 @@
     {
       "id": "nf:verb/completed",
       "type": "Verb",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "completed"

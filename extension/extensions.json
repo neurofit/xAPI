@@ -9,18 +9,34 @@
     {
       "id": "nf:extension/lwa-category",
       "type": "ActivityExtension",
-      "inScheme": "nf:v0",
+      "inScheme": "nf:v0.1",
       "deprecated": false,
       "prefLabel": {
         "en": "LWA category"
       },
       "definition": {
-        "en": "The activity category of a lifestyle wellness activity: one of the five categories of the neuroFit modified activity questionnaire (social, physical, mental, hobbies, tasks, and skills, or media). The value is the full IRI of the category's activity type."
+        "en": "The activity category of a lifestyle wellness activity: one of the five categories of the neuroFit modified activity questionnaire (social, physical, mental, hobbies, tasks, and skills, or reflection and media). The value is the full IRI of the category's activity type."
       },
       "recommendedActivityTypes": [
         "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity"
       ],
       "inlineSchema": "{\"type\": \"string\", \"enum\": [\"https://neurofit.github.io/xAPI/type/LWA/social\", \"https://neurofit.github.io/xAPI/type/LWA/physical\", \"https://neurofit.github.io/xAPI/type/LWA/mental\", \"https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills\", \"https://neurofit.github.io/xAPI/type/LWA/media\"]}"
+    },
+    {
+      "id": "nf:extension/mrs-15-scores",
+      "type": "ResultExtension",
+      "inScheme": "nf:v0.1",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "MRS-15 scores"
+      },
+      "definition": {
+        "en": "The four Military Readiness Scale (MRS-15) scores of a completed survey, each a percentage from 0 to 100: total military readiness (all 15 items), general-psychological readiness (items 1, 2, 4, 5, 7, 8, 10, 11, 13), technical readiness (items 6, 12, 15), and physical readiness (items 3 and 9 reverse-scored, and 14). Items are scored 0 (strongly disagree) to 4 (strongly agree)."
+      },
+      "recommendedVerbs": [
+        "http://adlnet.gov/expapi/verbs/completed"
+      ],
+      "inlineSchema": "{\"type\": \"object\", \"properties\": {\"total\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 100}, \"general-psychological\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 100}, \"technical\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 100}, \"physical\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 100}}, \"required\": [\"total\", \"general-psychological\", \"technical\", \"physical\"], \"additionalProperties\": false}"
     }
   ]
 }
