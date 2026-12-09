@@ -13,11 +13,15 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "library"
         },
         "description": {
           "en": "Visiting the Carmel Foundation library to read or borrow books and other materials."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
@@ -28,86 +32,110 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "cafe"
         },
         "description": {
           "en": "Buying, eating food, or visiting at the Carmel Foundation cafe."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/wellnesscenter",
+      "id": "nf:activity/CF/wellness-center",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "wellness center"
         },
         "description": {
           "en": "Visiting the Carmel Foundation Wellness Center."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/aarpsafedriving",
+      "id": "nf:activity/CF/aarp-safe-driving",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "AARP safe driving"
         },
         "description": {
           "en": "AARP driver safety course for older drivers."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/aiforimagecreation",
+      "id": "nf:activity/CF/ai-for-image-creation",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "AI for image creation"
         },
         "description": {
           "en": "Using AI tools to create and edit images from typed or spoken commands."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/agelessmotiontomusic",
+      "id": "nf:activity/CF/ageless-motion-to-music",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "ageless motion to music"
         },
         "description": {
           "en": "Self-directed, gentle movement to music, seated or standing, at your own pace."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/agingcreatively",
+      "id": "nf:activity/CF/aging-creatively",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "aging creatively"
         },
         "description": {
           "en": "Workshop on creativity, purpose, and connection during life transitions, with guided creative exercises."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
@@ -118,11 +146,15 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "art of Japanese flower arrangement"
         },
         "description": {
           "en": "Presentation on ikebana, the Japanese art of floral arrangement."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
@@ -133,56 +165,72 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "backgammon"
         },
         "description": {
           "en": "Hands-on class on backgammon rules and strategy, with friendly competitive play."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/balanceineverydaylife",
+      "id": "nf:activity/CF/balance-in-everyday-life",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "balance in everyday life"
         },
         "description": {
           "en": "Gentle movement exercises that support balance in daily activities like walking, standing, sitting, and lifting."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/bellydancing",
+      "id": "nf:activity/CF/belly-dancing",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "belly dancing"
         },
         "description": {
           "en": "Gentle, senior-friendly belly dancing focused on smooth movements to music."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/betterretirement",
+      "id": "nf:activity/CF/better-retirement",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "better retirement"
         },
         "description": {
           "en": "Informational session on using home equity, including home equity lines of credit and reverse mortgages, in retirement."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
@@ -193,86 +241,110 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "bingo"
         },
         "description": {
           "en": "Social bingo game with small prizes."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/writersgroup",
+      "id": "nf:activity/CF/writers-group",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "writers group"
         },
         "description": {
           "en": "Peer group where writers read their work aloud and give each other constructive feedback."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/cellphonebasics",
+      "id": "nf:activity/CF/cell-phone-basics",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "cell phone basics"
         },
         "description": {
           "en": "Introductory class on using a cell phone: options, settings, troubleshooting, and maintenance."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/drawingandpainting",
+      "id": "nf:activity/CF/drawing-and-painting",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "drawing and painting fundamentals"
         },
         "description": {
           "en": "Workshop on design, color theory, and acrylic painting techniques for all skill levels."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/earthstonesea",
+      "id": "nf:activity/CF/earth-stone-sea",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "earth, stone & sea"
         },
         "description": {
           "en": "Three-part nature art workshop: art with gathered natural materials, painting on sea stones, and nature art at the beach."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/exploringmindfulness",
+      "id": "nf:activity/CF/exploring-mindfulness",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "exploring mindfulness"
         },
         "description": {
           "en": "Three-session introduction to mindfulness and practical mindfulness skills for everyday use."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/media"
         }
       }
     },
@@ -283,101 +355,129 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "storytelling"
         },
         "description": {
           "en": "Workshop on crafting a short true personal story to tell before a live audience."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/foodismedicine",
+      "id": "nf:activity/CF/food-is-medicine",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "food is medicine"
         },
         "description": {
           "en": "Course series on food and nutrition for health."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/morningyoga",
+      "id": "nf:activity/CF/morning-yoga",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "gentle & strong morning yoga"
         },
         "description": {
           "en": "Gentle, strengthening yoga that links breath with each pose, with modifications for all levels."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/goldenconnections",
+      "id": "nf:activity/CF/golden-connections",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "golden connections"
         },
         "description": {
           "en": "Workshop series on planning how to age in your home and community, including the costs of living alone versus shared housing."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/impressionistpainting",
+      "id": "nf:activity/CF/impressionist-painting",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "impressionist painting"
         },
         "description": {
           "en": "Five-class series in Impressionist painting techniques using acrylics or non-toxic oils."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/internationalpoetryclub",
+      "id": "nf:activity/CF/international-poetry-club",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "international poetry club"
         },
         "description": {
           "en": "Discussion group exploring poems from around the world."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/introtopoetry",
+      "id": "nf:activity/CF/intro-to-poetry",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "intro to poetry"
         },
         "description": {
           "en": "Introductory class on reading and writing poetry, with writing prompts."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
@@ -388,11 +488,15 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "kaffeeklatsch"
         },
         "description": {
           "en": "German conversation practice over coffee with a native speaker."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
@@ -403,86 +507,110 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "let's go birding"
         },
         "description": {
           "en": "Presentation on local bird species, identification, and where to spot birds."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/mahjong101",
+      "id": "nf:activity/CF/mahjong-101",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "mahjong 101"
         },
         "description": {
           "en": "Beginner mahjong class covering tile recognition and basic strategy."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/mahjong102",
+      "id": "nf:activity/CF/mahjong-102",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "mahjong 102"
         },
         "description": {
           "en": "Intermediate mahjong class following mahjong 101."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/mahjong103",
+      "id": "nf:activity/CF/mahjong-103",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "mahjong 103"
         },
         "description": {
           "en": "Advanced mahjong class on defensive play, hand optimization, and tactical decision-making."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/mental"
         }
       }
     },
     {
-      "id": "nf:activity/CF/mensgroup",
+      "id": "nf:activity/CF/mens-group",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "men's group: navigating life"
         },
         "description": {
           "en": "Discussion group for men on practical tools for life challenges, drawing on neuroscience."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/olderwiserhappier",
+      "id": "nf:activity/CF/older-wiser-happier",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "older, wiser, happier"
         },
         "description": {
           "en": "Recurring group on aging well."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
@@ -493,11 +621,15 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "paperscapes"
         },
         "description": {
           "en": "Paper-cutting art class making layered marine animal and coastal landscape pictures."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
@@ -508,71 +640,91 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "pilates for strength & control"
         },
         "description": {
           "en": "Full-body class blending Pilates core work with strength, balance, and coordination training for everyday movement."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/poetrymusicmeaning",
+      "id": "nf:activity/CF/poetry-music-meaning",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "poetry, music & meaning"
         },
         "description": {
           "en": "Reading group on the poetry of Rainer Maria Rilke and its settings to music."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/purposefulretirement",
+      "id": "nf:activity/CF/purposeful-retirement",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "purposeful retirement"
         },
         "description": {
           "en": "Online workshop series on meaning, purpose, and habits, building a plan for retirement."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/rootedincare",
+      "id": "nf:activity/CF/rooted-in-care",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "rooted in care"
         },
         "description": {
           "en": "Overview of community programs, resources, and support services for older adults."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/skincare101",
+      "id": "nf:activity/CF/skin-care-101",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "skin care 101"
         },
         "description": {
           "en": "Talk on skin types and affordable skin care."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
@@ -583,41 +735,53 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "stability"
         },
         "description": {
           "en": "Talk on how stability works and how to train it at any age; not a workout."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/stayingsafeonline",
+      "id": "nf:activity/CF/staying-safe-online",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "staying safe online"
         },
         "description": {
           "en": "Class on protecting privacy online, reducing spam, and spotting phishing."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/stretchandstrengthen",
+      "id": "nf:activity/CF/stretch-and-strengthen",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "stretch & strengthen"
         },
         "description": {
           "en": "Workout combining core strengthening, Pilates principles, and restorative stretching for stability, posture, and mobility."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
@@ -628,101 +792,129 @@
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "taiji (tai chi)"
         },
         "description": {
           "en": "Gentle, flowing mindful movement that builds balance, calm, and awareness."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/physical"
         }
       }
     },
     {
-      "id": "nf:activity/CF/teatalk",
+      "id": "nf:activity/CF/tea-talk",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "tea talk"
         },
         "description": {
           "en": "Talk on the history, traditions, and etiquette of afternoon tea, with a tea and scone tasting."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/travelsharing",
+      "id": "nf:activity/CF/travel-sharing",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "travel sharing"
         },
         "description": {
           "en": "Casual peer discussion sharing travel advice for a featured destination."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/social"
         }
       }
     },
     {
-      "id": "nf:activity/CF/femalesexuality",
+      "id": "nf:activity/CF/female-sexuality",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "understanding female sexuality"
         },
         "description": {
           "en": "Class for women on how the body contributes to well-being, vitality, and connection."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/usingai",
+      "id": "nf:activity/CF/using-ai",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "using AI: everyday"
         },
         "description": {
           "en": "Two-part introduction to using AI tools for everyday tasks, problem-solving, and writing."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/usinginstagram",
+      "id": "nf:activity/CF/using-instagram",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "using Instagram"
         },
         "description": {
           "en": "Beginner, step-by-step class on browsing Instagram and keeping up with family, friends, and interests."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     },
     {
-      "id": "nf:activity/CF/woolfelting",
+      "id": "nf:activity/CF/wool-felting",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
+        "type": "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity",
         "name": {
           "en": "wool felting"
         },
         "description": {
           "en": "Craft workshop in felting wool."
+        },
+        "extensions": {
+          "https://neurofit.github.io/xAPI/extension/lwa-category": "https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills"
         }
       }
     }

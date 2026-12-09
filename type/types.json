@@ -7,75 +7,133 @@
   ],
   "@graph": [
     {
-      "id": "nf:type/nutrition",
+      "id": "nf:type/exposure",
       "type": "ActivityType",
       "inScheme": "nf:v0",
       "deprecated": false,
       "prefLabel": {
-        "en": "nutrition"
+        "en": "exposure"
       },
       "definition": {
-        "en": "An activity about eating habits, especially a whole-food, plant-predominant eating pattern. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
+        "en": "An exposure to an environmental, physical, or psychological stressor (e.g., sleep loss) that may affect health or performance. Follows the stressor and event classes of the Exposure Ontology (ExO)."
       }
     },
     {
-      "id": "nf:type/physical-activity",
+      "id": "nf:type/lifestyle-wellness-activity",
       "type": "ActivityType",
       "inScheme": "nf:v0",
       "deprecated": false,
       "prefLabel": {
-        "en": "physical activity"
+        "en": "lifestyle wellness activity"
       },
       "definition": {
-        "en": "An activity about regular, consistent physical activity and exercise. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
+        "en": "An everyday activity that may support brain health and wellness (e.g., socializing, exercise, reading, hobbies). Each one is placed in one of the five activity categories of the neuroFit modified activity questionnaire, given by the LWA category extension."
+      },
+      "narrower": [
+        "nf:type/LWA/social",
+        "nf:type/LWA/physical",
+        "nf:type/LWA/mental",
+        "nf:type/LWA/hobbies-tasks-skills",
+        "nf:type/LWA/media"
+      ]
+    },
+    {
+      "id": "nf:type/LWA/social",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "social"
+      },
+      "definition": {
+        "en": "An activity done with or for other people, in private (e.g., family, friends) or public (e.g., community events, clubs, religious services) settings. One of the five activity categories of the neuroFit modified activity questionnaire."
+      },
+      "broader": [
+        "nf:type/lifestyle-wellness-activity"
+      ]
+    },
+    {
+      "id": "nf:type/LWA/physical",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "physical"
+      },
+      "definition": {
+        "en": "An activity involving bodily movement or exercise, at light, moderate, or vigorous intensity (e.g., exercise, gardening, outdoor activities). One of the five activity categories of the neuroFit modified activity questionnaire."
+      },
+      "broader": [
+        "nf:type/lifestyle-wellness-activity"
+      ]
+    },
+    {
+      "id": "nf:type/LWA/mental",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "mental"
+      },
+      "definition": {
+        "en": "An activity that engages thinking, such as reading, writing, managing finances, teaching, or playing knowledge and strategy games. One of the five activity categories of the neuroFit modified activity questionnaire."
+      },
+      "broader": [
+        "nf:type/lifestyle-wellness-activity"
+      ]
+    },
+    {
+      "id": "nf:type/LWA/hobbies-tasks-skills",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "hobbies, tasks, and skills"
+      },
+      "definition": {
+        "en": "An activity that uses or builds a practical or creative skill, such as household tasks, repairs, cooking, music, arts and crafts, or classes. One of the five activity categories of the neuroFit modified activity questionnaire."
+      },
+      "broader": [
+        "nf:type/lifestyle-wellness-activity"
+      ]
+    },
+    {
+      "id": "nf:type/LWA/media",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "media"
+      },
+      "definition": {
+        "en": "An activity done mostly by taking in media or reflecting, with little active output (e.g., watching TV, listening to music or podcasts, scrolling social media, prayer, meditation). One of the five activity categories of the neuroFit modified activity questionnaire."
+      },
+      "broader": [
+        "nf:type/lifestyle-wellness-activity"
+      ]
+    },
+    {
+      "id": "nf:type/hfacs-code",
+      "type": "ActivityType",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "HFACS code"
+      },
+      "definition": {
+        "en": "A human factor that can contribute to mishaps, identified by its code in the Department of Defense Human Factors Analysis and Classification System (DoD HFACS)."
       }
     },
     {
-      "id": "nf:type/restorative-sleep",
+      "id": "nf:type/survey",
       "type": "ActivityType",
       "inScheme": "nf:v0",
       "deprecated": false,
       "prefLabel": {
-        "en": "restorative sleep"
+        "en": "survey"
       },
       "definition": {
-        "en": "An activity about getting sufficient, high-quality sleep. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
-      }
-    },
-    {
-      "id": "nf:type/stress-management",
-      "type": "ActivityType",
-      "inScheme": "nf:v0",
-      "deprecated": false,
-      "prefLabel": {
-        "en": "stress management"
-      },
-      "definition": {
-        "en": "An activity about recognizing and managing stress. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
-      }
-    },
-    {
-      "id": "nf:type/risky-substance-avoidance",
-      "type": "ActivityType",
-      "inScheme": "nf:v0",
-      "deprecated": false,
-      "prefLabel": {
-        "en": "avoidance of risky substances"
-      },
-      "definition": {
-        "en": "An activity about avoiding or reducing the use of tobacco, alcohol, and other risky substances. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
-      }
-    },
-    {
-      "id": "nf:type/social-connection",
-      "type": "ActivityType",
-      "inScheme": "nf:v0",
-      "deprecated": false,
-      "prefLabel": {
-        "en": "positive social connection"
-      },
-      "definition": {
-        "en": "An activity about building and keeping positive social relationships. One of the six pillars of lifestyle medicine (American College of Lifestyle Medicine)."
+        "en": "A standardized questionnaire or rating scale completed by self-report (e.g., NASA-TLX, MRS-15)."
       }
     }
   ]

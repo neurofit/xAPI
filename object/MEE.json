@@ -7,13 +7,13 @@
   ],
   "@graph": [
     {
-      "id": "nf:activity/MEE/sleeploss",
+      "id": "nf:activity/MEE/sleep-loss",
       "type": "Activity",
       "inScheme": "nf:v0",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
-        "type": "nf:type/exposure",
+        "type": "https://neurofit.github.io/xAPI/type/exposure",
         "name": {
           "en": "sleep loss"
         },

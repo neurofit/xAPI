@@ -1,0 +1,26 @@
+{
+  "@context": [
+    "https://w3id.org/xapi/profiles/context",
+    {
+      "nf": "https://neurofit.github.io/xAPI/"
+    }
+  ],
+  "@graph": [
+    {
+      "id": "nf:extension/lwa-category",
+      "type": "ActivityExtension",
+      "inScheme": "nf:v0",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "LWA category"
+      },
+      "definition": {
+        "en": "The activity category of a lifestyle wellness activity: one of the five categories of the neuroFit modified activity questionnaire (social, physical, mental, hobbies, tasks, and skills, or media). The value is the full IRI of the category's activity type."
+      },
+      "recommendedActivityTypes": [
+        "https://neurofit.github.io/xAPI/type/lifestyle-wellness-activity"
+      ],
+      "inlineSchema": "{\"type\": \"string\", \"enum\": [\"https://neurofit.github.io/xAPI/type/LWA/social\", \"https://neurofit.github.io/xAPI/type/LWA/physical\", \"https://neurofit.github.io/xAPI/type/LWA/mental\", \"https://neurofit.github.io/xAPI/type/LWA/hobbies-tasks-skills\", \"https://neurofit.github.io/xAPI/type/LWA/media\"]}"
+    }
+  ]
+}
