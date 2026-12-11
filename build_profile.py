@@ -14,11 +14,9 @@ PROFILE = ROOT / "profile.json"
 # Concept files in the order they appear in the profile.
 SOURCES = ["verb", "type", "extension", "object"]
 
-
 def load(path):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
-
 
 def main():
     profile = load(PROFILE)

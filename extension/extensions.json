@@ -9,7 +9,7 @@
     {
       "id": "nf:extension/lwa-category",
       "type": "ActivityExtension",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "LWA category"
@@ -25,7 +25,7 @@
     {
       "id": "nf:extension/mrs-15-scores",
       "type": "ResultExtension",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "MRS-15 scores"

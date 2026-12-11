@@ -9,7 +9,7 @@
     {
       "id": "nf:activity/surveys/nasa-tlx",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -25,7 +25,7 @@
     {
       "id": "nf:activity/surveys/mrs-15",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -41,7 +41,7 @@
     {
       "id": "nf:activity/surveys/nsi-22",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -57,7 +57,7 @@
     {
       "id": "nf:activity/surveys/acq-27",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -73,7 +73,7 @@
     {
       "id": "nf:activity/surveys/acq-43",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",

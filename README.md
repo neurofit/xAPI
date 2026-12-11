@@ -1,12 +1,13 @@
 neuroFit xAPI profile
-version: v0.1
+version: v0.2
 
 ## Verbs
 Convention is that verbs are few, generic, reusable, and all past tense:
 - Attended
+- Commented
 - Completed
 
-In v0.1, the verbs are attended and completed.
+In v0.2, the verbs are attended, commented, and completed. For commented, the text goes in result.response.
 
 ## Object
 An object is a required element of an xAPI statement that accepts:
@@ -42,7 +43,7 @@ Each published change to the profile gets a new version; a published version is 
 - Set "inScheme" of every concept to the new version (it names the profile version being described), then rebuild.
 - Never rename or delete a published id. To retire a concept, set "deprecated": true and, if it has a replacement, add the new concept alongside it.
 
-Versions so far: v0 (2026-11-07), v0.1 (2026-12-08: hyphenated ids, lifestyle wellness activity type with the LWA category extension, survey and HFACS code types, MRS-15 scores extension).
+Versions so far: v0 (2026-11-07), v0.1 (2026-12-08: hyphenated ids, lifestyle wellness activity type with the LWA category extension, survey and HFACS code types, MRS-15 scores extension), v0.2 (2026-12-11: commented verb).
 
 # Standards
 This project uses W3C standards: 

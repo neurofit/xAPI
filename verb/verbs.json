@@ -9,7 +9,7 @@
     {
       "id": "nf:verb/attended",
       "type": "Verb",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "attended"
@@ -24,7 +24,7 @@
     {
       "id": "nf:verb/completed",
       "type": "Verb",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "completed"
@@ -34,6 +34,21 @@
       },
       "exactMatch": [
         "http://adlnet.gov/expapi/verbs/completed"
+      ]
+    },
+    {
+      "id": "nf:verb/commented",
+      "type": "Verb",
+      "inScheme": "nf:v0.2",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "commented"
+      },
+      "definition": {
+        "en": "Indicates the actor offered an opinion, note, or written account of the activity; the text is in the statement's result.response."
+      },
+      "exactMatch": [
+        "http://adlnet.gov/expapi/verbs/commented"
       ]
     }
   ]

@@ -21,6 +21,13 @@
   },
   "versions": [
     {
+      "id": "nf:v0.2",
+      "wasRevisionOf": [
+        "nf:v0.1"
+      ],
+      "generatedAtTime": "2026-12-11T00:00:00Z"
+    },
+    {
       "id": "nf:v0.1",
       "wasRevisionOf": [
         "nf:v0"
@@ -36,7 +43,7 @@
     {
       "id": "nf:verb/attended",
       "type": "Verb",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "attended"
@@ -51,7 +58,7 @@
     {
       "id": "nf:verb/completed",
       "type": "Verb",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "completed"
@@ -64,9 +71,24 @@
       ]
     },
     {
+      "id": "nf:verb/commented",
+      "type": "Verb",
+      "inScheme": "nf:v0.2",
+      "deprecated": false,
+      "prefLabel": {
+        "en": "commented"
+      },
+      "definition": {
+        "en": "Indicates the actor offered an opinion, note, or written account of the activity; the text is in the statement's result.response."
+      },
+      "exactMatch": [
+        "http://adlnet.gov/expapi/verbs/commented"
+      ]
+    },
+    {
       "id": "nf:type/exposure",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "exposure"
@@ -78,7 +100,7 @@
     {
       "id": "nf:type/lifestyle-wellness-activity",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "lifestyle wellness activity"
@@ -97,7 +119,7 @@
     {
       "id": "nf:type/LWA/social",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "social"
@@ -112,7 +134,7 @@
     {
       "id": "nf:type/LWA/physical",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "physical"
@@ -127,7 +149,7 @@
     {
       "id": "nf:type/LWA/mental",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "mental"
@@ -142,7 +164,7 @@
     {
       "id": "nf:type/LWA/hobbies-tasks-skills",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "hobbies, tasks, and skills"
@@ -157,7 +179,7 @@
     {
       "id": "nf:type/LWA/media",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "reflection and media"
@@ -172,7 +194,7 @@
     {
       "id": "nf:type/hfacs-code",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "HFACS code"
@@ -184,7 +206,7 @@
     {
       "id": "nf:type/survey",
       "type": "ActivityType",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "survey"
@@ -196,7 +218,7 @@
     {
       "id": "nf:extension/lwa-category",
       "type": "ActivityExtension",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "LWA category"
@@ -212,7 +234,7 @@
     {
       "id": "nf:extension/mrs-15-scores",
       "type": "ResultExtension",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "prefLabel": {
         "en": "MRS-15 scores"
@@ -228,7 +250,7 @@
     {
       "id": "nf:activity/CF/library",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -247,7 +269,7 @@
     {
       "id": "nf:activity/CF/cafe",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -266,7 +288,7 @@
     {
       "id": "nf:activity/CF/wellness-center",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -285,7 +307,7 @@
     {
       "id": "nf:activity/CF/aarp-safe-driving",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -304,7 +326,7 @@
     {
       "id": "nf:activity/CF/ai-for-image-creation",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -323,7 +345,7 @@
     {
       "id": "nf:activity/CF/ageless-motion-to-music",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -342,7 +364,7 @@
     {
       "id": "nf:activity/CF/aging-creatively",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -361,7 +383,7 @@
     {
       "id": "nf:activity/CF/ikebana",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -380,7 +402,7 @@
     {
       "id": "nf:activity/CF/backgammon",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -399,7 +421,7 @@
     {
       "id": "nf:activity/CF/balance-in-everyday-life",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -418,7 +440,7 @@
     {
       "id": "nf:activity/CF/belly-dancing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -437,7 +459,7 @@
     {
       "id": "nf:activity/CF/better-retirement",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -456,7 +478,7 @@
     {
       "id": "nf:activity/CF/bingo",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -475,7 +497,7 @@
     {
       "id": "nf:activity/CF/writers-group",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -494,7 +516,7 @@
     {
       "id": "nf:activity/CF/cell-phone-basics",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -513,7 +535,7 @@
     {
       "id": "nf:activity/CF/drawing-and-painting",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -532,7 +554,7 @@
     {
       "id": "nf:activity/CF/earth-stone-sea",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -551,7 +573,7 @@
     {
       "id": "nf:activity/CF/exploring-mindfulness",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -570,7 +592,7 @@
     {
       "id": "nf:activity/CF/storytelling",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -589,7 +611,7 @@
     {
       "id": "nf:activity/CF/food-is-medicine",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -608,7 +630,7 @@
     {
       "id": "nf:activity/CF/morning-yoga",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -627,7 +649,7 @@
     {
       "id": "nf:activity/CF/golden-connections",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -646,7 +668,7 @@
     {
       "id": "nf:activity/CF/impressionist-painting",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -665,7 +687,7 @@
     {
       "id": "nf:activity/CF/international-poetry-club",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -684,7 +706,7 @@
     {
       "id": "nf:activity/CF/intro-to-poetry",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -703,7 +725,7 @@
     {
       "id": "nf:activity/CF/kaffeeklatsch",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -722,7 +744,7 @@
     {
       "id": "nf:activity/CF/birding",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -741,7 +763,7 @@
     {
       "id": "nf:activity/CF/mahjong-101",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -760,7 +782,7 @@
     {
       "id": "nf:activity/CF/mahjong-102",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -779,7 +801,7 @@
     {
       "id": "nf:activity/CF/mahjong-103",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -798,7 +820,7 @@
     {
       "id": "nf:activity/CF/mens-group",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -817,7 +839,7 @@
     {
       "id": "nf:activity/CF/older-wiser-happier",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -836,7 +858,7 @@
     {
       "id": "nf:activity/CF/paperscapes",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -855,7 +877,7 @@
     {
       "id": "nf:activity/CF/pilates",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -874,7 +896,7 @@
     {
       "id": "nf:activity/CF/poetry-music-meaning",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -893,7 +915,7 @@
     {
       "id": "nf:activity/CF/purposeful-retirement",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -912,7 +934,7 @@
     {
       "id": "nf:activity/CF/rooted-in-care",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -931,7 +953,7 @@
     {
       "id": "nf:activity/CF/skin-care-101",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -950,7 +972,7 @@
     {
       "id": "nf:activity/CF/stability",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -969,7 +991,7 @@
     {
       "id": "nf:activity/CF/staying-safe-online",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -988,7 +1010,7 @@
     {
       "id": "nf:activity/CF/stretch-and-strengthen",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1007,7 +1029,7 @@
     {
       "id": "nf:activity/CF/taiji",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1026,7 +1048,7 @@
     {
       "id": "nf:activity/CF/tea-talk",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1045,7 +1067,7 @@
     {
       "id": "nf:activity/CF/travel-sharing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1064,7 +1086,7 @@
     {
       "id": "nf:activity/CF/female-sexuality",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1083,7 +1105,7 @@
     {
       "id": "nf:activity/CF/using-ai",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1102,7 +1124,7 @@
     {
       "id": "nf:activity/CF/using-instagram",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1121,7 +1143,7 @@
     {
       "id": "nf:activity/CF/wool-felting",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1140,7 +1162,7 @@
     {
       "id": "nf:activity/HFACS/task-saturation",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1156,7 +1178,7 @@
     {
       "id": "nf:activity/HFACS/fatigue",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1172,7 +1194,7 @@
     {
       "id": "nf:activity/HFACS/channelized-attention",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1188,7 +1210,7 @@
     {
       "id": "nf:activity/HFACS/burnout",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1204,7 +1226,7 @@
     {
       "id": "nf:activity/HFACS/haste",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1220,7 +1242,7 @@
     {
       "id": "nf:activity/HFACS/spatial-disorientation",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1236,7 +1258,7 @@
     {
       "id": "nf:activity/HFACS/distraction",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1252,7 +1274,7 @@
     {
       "id": "nf:activity/LWA/confidantes",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1271,7 +1293,7 @@
     {
       "id": "nf:activity/LWA/socializing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1290,7 +1312,7 @@
     {
       "id": "nf:activity/LWA/meeting-people",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1309,7 +1331,7 @@
     {
       "id": "nf:activity/LWA/community-events",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1328,7 +1350,7 @@
     {
       "id": "nf:activity/LWA/volunteering",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1347,7 +1369,7 @@
     {
       "id": "nf:activity/LWA/caregiving",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1366,7 +1388,7 @@
     {
       "id": "nf:activity/LWA/pet-care",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1385,7 +1407,7 @@
     {
       "id": "nf:activity/LWA/phone-video",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1404,7 +1426,7 @@
     {
       "id": "nf:activity/LWA/in-person",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1423,7 +1445,7 @@
     {
       "id": "nf:activity/LWA/acquaintances",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1442,7 +1464,7 @@
     {
       "id": "nf:activity/LWA/going-out",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1461,7 +1483,7 @@
     {
       "id": "nf:activity/LWA/lecture",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1480,7 +1502,7 @@
     {
       "id": "nf:activity/LWA/religious-service",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1499,7 +1521,7 @@
     {
       "id": "nf:activity/LWA/club-meeting",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1518,7 +1540,7 @@
     {
       "id": "nf:activity/LWA/hosting",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1537,7 +1559,7 @@
     {
       "id": "nf:activity/LWA/hatha-yoga",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1556,7 +1578,7 @@
     {
       "id": "nf:activity/LWA/qi-gong",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1575,7 +1597,7 @@
     {
       "id": "nf:activity/LWA/pickleball",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1594,7 +1616,7 @@
     {
       "id": "nf:activity/LWA/dog-walk",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1613,7 +1635,7 @@
     {
       "id": "nf:activity/LWA/social-physical",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1632,7 +1654,7 @@
     {
       "id": "nf:activity/LWA/light-exercise",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1651,7 +1673,7 @@
     {
       "id": "nf:activity/LWA/moderate-exercise",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1670,7 +1692,7 @@
     {
       "id": "nf:activity/LWA/vigorous-exercise",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1689,7 +1711,7 @@
     {
       "id": "nf:activity/LWA/gardening",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1708,7 +1730,7 @@
     {
       "id": "nf:activity/LWA/outdoor",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1727,7 +1749,7 @@
     {
       "id": "nf:activity/LWA/reading",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1746,7 +1768,7 @@
     {
       "id": "nf:activity/LWA/writing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1765,7 +1787,7 @@
     {
       "id": "nf:activity/LWA/organizing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1784,7 +1806,7 @@
     {
       "id": "nf:activity/LWA/problem-solving",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1803,7 +1825,7 @@
     {
       "id": "nf:activity/LWA/group-problem-solving",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1822,7 +1844,7 @@
     {
       "id": "nf:activity/LWA/complex-decisions",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1841,7 +1863,7 @@
     {
       "id": "nf:activity/LWA/competitive-games",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1860,7 +1882,7 @@
     {
       "id": "nf:activity/LWA/reasoning-games",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1879,7 +1901,7 @@
     {
       "id": "nf:activity/LWA/knowledge-games",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1898,7 +1920,7 @@
     {
       "id": "nf:activity/LWA/mentoring",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1917,7 +1939,7 @@
     {
       "id": "nf:activity/LWA/shopping",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1936,7 +1958,7 @@
     {
       "id": "nf:activity/LWA/online-shopping",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1955,7 +1977,7 @@
     {
       "id": "nf:activity/LWA/research",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1974,7 +1996,7 @@
     {
       "id": "nf:activity/LWA/novelty",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -1993,7 +2015,7 @@
     {
       "id": "nf:activity/LWA/books",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2012,7 +2034,7 @@
     {
       "id": "nf:activity/LWA/news",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2031,7 +2053,7 @@
     {
       "id": "nf:activity/LWA/email",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2050,7 +2072,7 @@
     {
       "id": "nf:activity/LWA/creative-writing",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2069,7 +2091,7 @@
     {
       "id": "nf:activity/LWA/finances",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2088,7 +2110,7 @@
     {
       "id": "nf:activity/LWA/giving-talk",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2107,7 +2129,7 @@
     {
       "id": "nf:activity/LWA/travel",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2126,7 +2148,7 @@
     {
       "id": "nf:activity/LWA/word-games",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2145,7 +2167,7 @@
     {
       "id": "nf:activity/LWA/strategy-games",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2164,7 +2186,7 @@
     {
       "id": "nf:activity/LWA/familiar-hobby",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2183,7 +2205,7 @@
     {
       "id": "nf:activity/LWA/new-skill",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2202,7 +2224,7 @@
     {
       "id": "nf:activity/LWA/creative",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2221,7 +2243,7 @@
     {
       "id": "nf:activity/LWA/repairs",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2240,7 +2262,7 @@
     {
       "id": "nf:activity/LWA/chores",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2259,7 +2281,7 @@
     {
       "id": "nf:activity/LWA/cooking",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2278,7 +2300,7 @@
     {
       "id": "nf:activity/LWA/mechanical",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2297,7 +2319,7 @@
     {
       "id": "nf:activity/LWA/making-music",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2316,7 +2338,7 @@
     {
       "id": "nf:activity/LWA/arts-crafts",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2335,7 +2357,7 @@
     {
       "id": "nf:activity/LWA/skill",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2354,7 +2376,7 @@
     {
       "id": "nf:activity/LWA/classes",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2373,7 +2395,7 @@
     {
       "id": "nf:activity/LWA/dhyana-yoga",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2392,7 +2414,7 @@
     {
       "id": "nf:activity/LWA/watching-tv",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2411,7 +2433,7 @@
     {
       "id": "nf:activity/LWA/listening",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2430,7 +2452,7 @@
     {
       "id": "nf:activity/LWA/social-media",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2449,7 +2471,7 @@
     {
       "id": "nf:activity/LWA/tv",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2468,7 +2490,7 @@
     {
       "id": "nf:activity/LWA/prayer",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2487,7 +2509,7 @@
     {
       "id": "nf:activity/LWA/meditation",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2506,7 +2528,7 @@
     {
       "id": "nf:activity/LWA/podcasts",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2525,7 +2547,7 @@
     {
       "id": "nf:activity/LWA/talk-radio",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2544,7 +2566,7 @@
     {
       "id": "nf:activity/LWA/music",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2563,7 +2585,7 @@
     {
       "id": "nf:activity/MEE/sleep-loss",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2579,7 +2601,7 @@
     {
       "id": "nf:activity/surveys/nasa-tlx",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2595,7 +2617,7 @@
     {
       "id": "nf:activity/surveys/mrs-15",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2611,7 +2633,7 @@
     {
       "id": "nf:activity/surveys/nsi-22",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2627,7 +2649,7 @@
     {
       "id": "nf:activity/surveys/acq-27",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
@@ -2643,7 +2665,7 @@
     {
       "id": "nf:activity/surveys/acq-43",
       "type": "Activity",
-      "inScheme": "nf:v0.1",
+      "inScheme": "nf:v0.2",
       "deprecated": false,
       "activityDefinition": {
         "@context": "https://w3id.org/xapi/profiles/activity-context",
