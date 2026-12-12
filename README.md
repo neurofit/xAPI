@@ -7,7 +7,7 @@ Convention is that verbs are few, generic, reusable, and all past tense:
 - Commented
 - Completed
 
-In v0.2, the verbs are attended, commented, and completed. For commented, the text goes in result.response.
+In v0.2, the verbs are attended, commented, and completed. For commented, the text goes in result.response, and the object is what was commented on: an activity, or a StatementRef to an earlier statement. A comment on a logged lifestyle wellness activity refers to its completed statement. (This wording is in verb/verbs.json for the next version; the published v0.2 says only "of the activity".)
 
 ## Object
 An object is a required element of an xAPI statement that accepts:

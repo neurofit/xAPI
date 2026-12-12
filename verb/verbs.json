@@ -45,7 +45,7 @@
         "en": "commented"
       },
       "definition": {
-        "en": "Indicates the actor offered an opinion, note, or written account of the activity; the text is in the statement's result.response."
+        "en": "Indicates the actor offered an opinion, note, or written account; the text is in the statement's result.response. The object is what was commented on: an activity, or a StatementRef to an earlier statement (e.g. a comment on a logged lifestyle wellness activity refers to its completed statement)."
       },
       "exactMatch": [
         "http://adlnet.gov/expapi/verbs/commented"
